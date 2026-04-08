@@ -1,0 +1,305 @@
+FR.IA.02.
+TPD
+-
+TUGAS
+PRAKTIK
+DEMONSTRASI
+Skema Sertifikasi
+(
+KKNI
+/Okupasi/
+Klaster
+)
+Judul
+:
+PENGEMBANG WEB PRATAMA (JUNIOR WEB DEVELOPER)
+Nomor
+:
+020403
+TUK
+:
+Sewaktu/Tempat
+Kerja/Mandiri*
+Nama Asesor
+:
+Nama
+Asesi
+:
+Tanggal
+:
+*Coret
+yang
+tidak perlu
+Petunjuk
+Baca
+dan
+pelajari
+setiap
+instruksi
+kerja
+di
+bawah
+ini
+dengan
+cermat
+sebelum
+melaksanakan
+praktek
+Klarifikasi
+kepada
+asesor
+kompetensi
+apabila
+ada
+hal-hal
+yang
+belum
+jelas
+Laksanakan
+pekerjaan
+sesuai
+dengan
+urutan
+proses
+yang
+sudah
+ditetapkan
+Seluruh
+proses
+kerja
+mengacu
+kepada
+SOP/WI
+yang
+dipersyaratkan (Jika
+Ada)
+Skenario
+Tugas
+Praktik
+Demonstrasi
+Kelompok Pekerjaan 1
+Melakukan perancangan
+No.
+Kode
+Unit
+Judul
+Unit
+1.
+J.620100.005.02
+Mengimplementasikan user interface
+Skenario
+Tugas
+Praktik
+Demonstrasi
+:
+Anda sebagai 
+seorang 
+Junior Web Developer
+ di
+ Sebuah 
+perusahaan 
+x
+, anda 
+memiliki
+tugas
+untuk
+Mengimplementasikan user interface
+. 
+Demonstrasikan
+tugas
+berikut
+ini
+ :
+Buatlah
+mock up/
+rancangan
+ user interface 
+sebuah
+aplikasi
+ bookstore
+ (
+silahkan
+menggunakan
+aplikasi
+ yang 
+dikuasai
+, 
+seperti
+; 
+figma
+, sketch, 
+canva
+atau
+ yang 
+lainnya
+).
+Hasil yang dikumpulkan : file rancangan/mock up aplikasi BookStore
+Perlengkapan
+dan
+Peralatan
+:
+Peralatan :
+Manual bahasa pemrograman
+Perangkat lunak pemrograman terkait
+Perlengkapan :
+Referensi pembuatan mock up
+Durasi
+Waktu
+:
+60
+ Menit
+Kelompok Pekerjaan 2
+Menulis kode sumber
+No.
+Kode Unit
+Judul Unit
+1.
+J.620100.010.01
+Menerapkan perintah eksekusi bahasa pemrograman berbasis teks, grafik, dan multimedia
+2.
+J.620100.015.01
+Menyusun fungsi, file atau sumber daya pemrograman yang lain dalam organisasi yang rapi
+3.
+J.620100.016.01
+Menulis kode dengan prinsip sesuai guidelines dan best practices
+4.
+J.620100.017.02
+Mengimplementasikan pemrograman terstruktur
+5.
+J.620100.019.02
+Menggunakan library atau komponen pre-existing
+Skenario
+Tugas
+Praktik
+Demonstrasi
+:
+Anda sebagai seorang 
+Junior Web Developer
+ di
+ Sebuah 
+perusahaan x, anda 
+memiliki
+tugas
+untuk
+Menerapkan perintah eksekusi bahasa pemrograman berbasis teks, grafik, dan multimedia
+, 
+Menyusun fungsi, file atau sumber daya pemrograman yang lain dalam organisasi yang rapi
+, 
+Menulis kode dengan prinsip sesuai guidelines dan best practices
+,  
+Mengimplementasikan pemrograman terstruktur
+ dan 
+Menggunakan library atau komponen pre-existing
+. 
+Demonstrasikan
+tugas
+berikut
+:
+Dipersilahkan untuk menggunakan framework
+/template
+ yang dikuasai
+Berikan komentar mengenai deskripsi disetiap fungsi/program
+Penulisan 
+kode 
+harus 
+sesuai guidelines dan best practices
+Buatlah 
+Aplikasi BookStore
+yang 
+memiliki 2 aktor yaitu Admin dan User :
+Admin: Seseorang yang melakukan control dan memonitor keseluruhan data Buku.
+Add/Update/Delete Kategori Buku
+Add/Update/Delete Data Buku
+List User yang sudah terdaftar
+List pesanan buku dari user yang berbeda-beda
+User: Seseorang yang ingin melakukan pembelian Buku.
+Registrasi User
+Login User
+Melihat detail halaman About Us
+Contact to Admin (Mengirim pesan ke admin)
+Pencarian Buku
+Add to Cart Buku (Order memasukkan buku ke dalam keranjang)
+Payment at Delivery (Pembayaran buku sebelum buku di kirim)
+Gunakan objek gambar/video dari internet yang tidak melanggar hak cipta
+Hasil yang dikumpulkan : file aplikasi BookStore, silahkan upload di github dan buatlah laporan pada Ms. Word yang isinya link github aplikasi BookStore
+, link rancangan/mockup
+ dan screenshoot tampilan aplikasi kemudian upload di 
+https://lspmi.co.id
+Perlengkapan
+dan
+Peralatan
+: 
+Peralatan:
+Perangkat keras komputer atau mesin sejenis
+Perangkat keras atau perangkat lunak berupa simulator atau emulator sebagai target eksekusi
+Perangkat Lunak editor source code
+Perangkat lunak lingkungan pengembangan antara misalnya sistem operasi, web server (atau sejenisnya), Database Management System (DBMS)
+Perangkat keras komputer atau mesin sejenis yang digunakan untuk membuat code, mengksekusi code, dan menguji coba code
+Perangkat lunak lingkungan pengembangan antara lain : sistem operasi, web server (atau sejenisnya), DBMS, perangkat lunak dokumentasi versioning source code
+Petunjuk teknis bahasa pemrograman terkait
+Spesifikasi teknis aplikasi yang sedang dibuat
+Perangkat lunak terkait
+Perangkat lunak pemrograman yang sesuai
+Perangkat keras yang sesuai
+Dokumen teknis aplikasi yang akan dipergunakan kembali
+Spesifikasi aplikasi yang akan dikembangkan
+Kode sumber dan Perangkat lunak yang lama
+Manual bahasa pemrograman
+Perlengkapan:
+Formulir laporan eksekusi source code
+Formulir daftar sumber daya pemrograman
+Petunjuk teknis bahasa pemrograman terkait
+Algoritma program
+Durasi
+Waktu 
+: 
+180
+ Menit
+ASESI :
+Nama
+:
+Tanda tangan
+dan 
+Tanggal
+:
+ASESOR
+:
+Nama
+:
+No.
+Reg
+:
+Tanda tangan
+dan
+Tanggal
+:
+PENYUSUN
+DAN
+VALIDATOR
+STATUS
+NO
+NAMA
+NOMOR MET
+TANDA TANGAN DAN TANGGAL
+PENYUSUN
+1
+Ibnu
+ Umar 
+Sarip
+MET.000.002272 2021
+11
+/0
+9
+/2024
+2
+VALIDATOR
+1
+Rinaldo
+ Reza 
+Pradana
+MET.000.005757 2018
+12
+/0
+9
+/2024
+2
